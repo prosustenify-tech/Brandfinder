@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BrandFindr</title>
+<style>
+body {
+  text-align: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+  background-color: #F5F6F8;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #FF9900;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<h1>BrandFindr</h1>
+<p>Find Brand Store on Amazon</p>
+
+<input type="text" id="brand" placeholder="Enter Brand Name">
+<br><br>
+<button onclick="searchBrand()">Search on Amazon</button>
+
+<script>
+function searchBrand() {
+  var brand = document.getElementById("brand").value;
+  var formatted = brand.trim().replace(/\s+/g, "+");
+  window.open("https://www.amazon.com/s?k=" + formatted, "_blank");
+}
+</script>
+
+</body>
+</html>
